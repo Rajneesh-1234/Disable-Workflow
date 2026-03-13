@@ -1,0 +1,13 @@
+name: Disable Workflow Video
+on:
+  push:
+    branches: [main]
+
+jobs:
+  disable:
+   runs-on: ubantu-latest
+
+   steps:
+     - name: Rajneesh
+       run: echo "Disable Workflow Video"
+  
